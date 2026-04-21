@@ -27,6 +27,11 @@ public class GreetingController {
         return greetingService.sayHello();
     }
 
+    @GetMapping("/Health")
+    public String health_check(){
+        return "project is live!";
+    }
+
     @GetMapping("/ByName")
     public String greetingWithUserName(@RequestParam(value = "firstName", defaultValue = "") String firstName,
                                        @RequestParam(value = "lastName", defaultValue = "") String lastName) {
